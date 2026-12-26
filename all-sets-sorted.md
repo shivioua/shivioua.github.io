@@ -42,7 +42,7 @@ Order by - [Newest](./all-sets.md) :: **[Top Listens](./all-sets-sorted.md)**
 * [Beachball (July 2018)](https://shivioua.github.io/fresh-dance-music/beachball-july-2018.html) _//_ 31🎧
 * [Winter solstice (December 2012)](https://shivioua.github.io/quantum-energy/winter-solstice-december-2012.html) _//_ 31🎧
 * [Still Waters Run Deep (December 2010)](https://shivioua.github.io/quantum-energy/still-waters-run-deep-december-2010.html) _//_ 30🎧
-* [**Moon Trip B2B (August 2026)**](https://shivioua.github.io/progressive-awake/moon-trip-b2b-august-2026.html) _//_ 26🎧
+* [Moon Trip B2B (August 2026)](https://shivioua.github.io/progressive-awake/moon-trip-b2b-august-2026.html) _//_ 26🎧
 * [Rebalancing (December 2022)](https://shivioua.github.io/progressive-awake/rebalancing-december-2022.html) _//_ 24🎧
 * [Modern Rock & Roll (July 2021)](https://shivioua.github.io/quantum-energy/modern-rock-and-roll-july-2021.html) _//_ 24🎧
 * [Lick The Groove (May 2021)](https://shivioua.github.io/quantum-energy/lick-the-groove-may-2010.html) _//_ 24🎧
@@ -67,6 +67,7 @@ Order by - [Newest](./all-sets.md) :: **[Top Listens](./all-sets-sorted.md)**
 * [Vinylegg (April 2020)](https://shivioua.github.io/quantum-energy/vinylegg-april-2020.html) _//_ 8🎧
 * [For An Angel (January 2010)](https://shivioua.github.io/fresh-dance-music/for-an-angel-january-2010.html) _//_ 8🎧
 * [Tribute to CDQ Burakowska (April 2021)](https://shivioua.github.io/quantum-energy/tribute-to-cdq-burakowska-april-2021.html) _//_ 3🎧
+* [**Dandelions (May 2026)**](https://shivioua.github.io/progressive-awake/dandelions-may-2026.html) _//_ 0🎧
 
 Total plays: **6.3k🎧**  
 Total amount of sets: **63🎶**  
