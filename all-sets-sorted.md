@@ -59,7 +59,7 @@ Order by - [Newest](./all-sets.md) :: **[Top Listens](./all-sets-sorted.md)**
 * [Ungovernable Appetence (September 2009)](https://shivioua.github.io/progressive-awake/ungovernable-appetence-september-2009.html) _//_ 16🎧
 * [House Sweet House (March 2010)](https://shivioua.github.io/fresh-dance-music/house-sweet-house-march-2010.html) _//_ 15🎧
 * [Chillstep (June 2011)](https://shivioua.github.io/quantum-energy/chillstep-june-2011.html) _//_ 12🎧
-* [Faixa Azul (June 2023)](https://shivioua.github.io/progressive-awake/faixa-azul-june-2023.html) _//_ 11🎧
+* [Faixa Azul (June 2023)](https://shivioua.github.io/progressive-awake/faixa-azul-august-2023.html) _//_ 11🎧
 * [Doubtfulness Waves (September 2009)](https://shivioua.github.io/progressive-awake/doubtfulness-waves-september-2009.html) _//_ 11🎧
 * [Knockout (March 2011)](https://shivioua.github.io/fresh-dance-music/knockout-march-2011.html) _//_ 11🎧
 * [Music Is My Oxygen (January 2010)](https://shivioua.github.io/progressive-awake/music-is-my-oxygen-january-2010.html) _//_ 10🎧
@@ -67,12 +67,12 @@ Order by - [Newest](./all-sets.md) :: **[Top Listens](./all-sets-sorted.md)**
 * [Vinylegg (April 2020)](https://shivioua.github.io/quantum-energy/vinylegg-april-2020.html) _//_ 8🎧
 * [For An Angel (January 2010)](https://shivioua.github.io/fresh-dance-music/for-an-angel-january-2010.html) _//_ 8🎧
 * [Tribute to CDQ Burakowska (April 2021)](https://shivioua.github.io/quantum-energy/tribute-to-cdq-burakowska-april-2021.html) _//_ 3🎧
-* [**Dandelions (May 2026)**](https://shivioua.github.io/progressive-awake/dandelions-may-2026.html) _//_ 0🎧
+* [**Dandelions (May 2026)**](https://shivioua.github.io/progressive-awake/dandelions-may-2026.html) _//_ 2🎧
 
 Total plays: **6.3k🎧**  
-Total amount of sets: **63🎶**  
+Total amount of sets: **64🎶**  
 
-Thank you for listening.
+Thank you for listening 😍
 
 ----
 

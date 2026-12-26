@@ -4,12 +4,8 @@
 
 Order by - **[Newest](./all-sets.md)** :: [Top Listens](./all-sets-sorted.md)
 
-<!--
-* [**Turtles (December 2026)**]()??? _//_ 0🎧
-* [**Lizards (December 2026)**]()??? _//_ 0🎧
--->
 * [Moon Trip B2B (August 2026)](https://shivioua.github.io/progressive-awake/moon-trip-b2b-august-2026.html) _//_ 26🎧
-* [**Dandelions (May 2026)**](https://shivioua.github.io/progressive-awake/dandelions-may-2026.html) _//_ 0🎧
+* [**Dandelions (May 2026)**](https://shivioua.github.io/progressive-awake/dandelions-may-2026.html) _//_ 2🎧
 * [Rolls & Bass (December 2025)](https://shivioua.github.io/quantum-energy/rolls-and-bass-december-2025.html) _//_ 282🎧
 * [Freedom (October 2025)](https://shivioua.github.io/fresh-dance-music/freedom-october-2025.html) _//_ 51🎧
 * [Backstreet Bar (August 2024)](https://shivioua.github.io/progressive-awake/backstreet-bar-august-2024.html) _//_ 136🎧
@@ -74,7 +70,7 @@ Order by - **[Newest](./all-sets.md)** :: [Top Listens](./all-sets-sorted.md)
 * [Primrose (April 2008)](https://shivioua.github.io/fresh-dance-music/primrose-april-2008.html) _//_ 200🎧
 
 Total plays: **6.3k🎧**  
-Total amount of sets: **63🎶**  
+Total amount of sets: **64🎶**  
 
 Thank you for listening 😍
 
